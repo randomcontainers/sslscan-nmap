@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/sslscan package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/sslscan instead.
+name: sslscan-nmap
+owner: sslscan
+with: [nmap]
